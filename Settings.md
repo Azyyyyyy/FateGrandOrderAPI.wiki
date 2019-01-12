@@ -5,8 +5,8 @@
 
 ## Cache
 1. CacheServants (bool) This tells the API if to cache servants (true by default)
-2. CacheItems(bool) This tells the API if to cache items (true by default)
-3. CacheEnemies(bool) This tells the API if to cache enemies (true by default)
+2. CacheItems (bool) This tells the API if to cache items (true by default)
+3. CacheEnemies (bool) This tells the API if to cache enemies (true by default)
 4. CacheActiveSkills (bool) This tells the API if to cache active skills (true by default)
 5. CacheSkills (bool) This tells the API if to cache skills (true by default)
 6. CacheImages (bool) This tells the API if to cache images (true by default)
