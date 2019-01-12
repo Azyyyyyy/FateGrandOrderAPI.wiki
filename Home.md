@@ -36,7 +36,9 @@ To use this you would change the servant line to this
 ```cs
 var servant = FateGrandOrderParsing.GetServant("ServantName", presetsForInformation: PresetsForInformation.<Preset you want to use>); //Returns a Servant class
 ```
-You can also change the bools that tell the API what it's going to get, these are
+There is also a ToGrab class with three settings, ``Grab`` (Grab the content), ``DontGrab`` (Don't Grab the content) and ``NotSet`` (Isn't set if to grab or not grab (For Servants this will result in the content being grabbed))
+
+The ToGrab's that tell the API what it's going to get are:
 1. GetBasicInformation (Get's basic information)
 2. GetActiveSkills (Get's Active Skills)
 3. GetPassiveSkills (Get's Passive Skills)
@@ -52,11 +54,16 @@ You can also change the bools that tell the API what it's going to get, these ar
 
 To use them you would do
 ```cs
-var servant = FateGrandOrderParsing.GetServant("ServantName", GetImages: true);  //Returns a Servant class
+var servant = FateGrandOrderParsing.GetServant("ServantName", GetImages: ToGrab.Grab);  //Returns a Servant class
 ```
 ## Examples
 
 So let's say that you only wanted to get images then you would do
 ```cs
-var servant = FateGrandOrderParsing.GetServant("ServantName", presetsForInformation: PresetsForInformation.NotSet, GetImages: true); //Returns a Servant class
+var servant = FateGrandOrderParsing.GetServant("ServantName", presetsForInformation: PresetsForInformation.NotSet, GetImages: ToGrab.Grab); //Returns a Servant class
+```
+
+Or everything but the images then you would do
+```cs
+var servant = FateGrandOrderParsing.GetServant("ServantName", presetsForInformation: PresetsForInformation.AllInformation, GetImages: ToGrab.DontGrab); //Returns a Servant class
 ```
